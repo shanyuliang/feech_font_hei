@@ -1,0 +1,49 @@
+name: feech_font_hei
+version: 1.0.0
+description: "Flutter Experience Emma Can Help - Font - Hei"
+homepage: "https://github.com/shanyuliang/feech"
+repository: "https://github.com/shanyuliang/feech"
+issue_tracker: "https://github.com/shanyuliang/feech/issues"
+platforms:
+  android:
+  ios:
+  linux:
+  macos:
+  web:
+  windows:
+environment:
+  sdk: ">=3.13.7 <4.0.0"
+  flutter: ">=3.47.8"
+dependencies:
+  flutter:
+    sdk: flutter
+flutter:
+  generate: true
+  uses-material-design: true
+  fonts:
+    - family: FangZhengLanTingHeiPro
+      fonts:
+        - asset: assets/fonts/FZLTHProGlobal-Extralight.ttf
+          style: normal
+          weight: 200
+        - asset: assets/fonts/FZLTHProGlobal-Light.ttf
+          style: normal
+          weight: 300
+        - asset: assets/fonts/FZLTHProGlobal-Regular.ttf
+          style: normal
+          weight: 400
+        - asset: assets/fonts/FZLTHProGlobal-Demibold.ttf
+          style: normal
+          weight: 500
+        - asset: assets/fonts/FZLTHProGlobal-Semibold.ttf
+          style: normal
+          weight: 600
+        - asset: assets/fonts/FZLTHProGlobal-Bold.ttf
+          style: normal
+          weight: 700
+        - asset: assets/fonts/FZLTHProGlobal-Extrabold.ttf
+          style: normal
+          weight: 800
+        - asset: assets/fonts/FZLTHProGlobal-Heavy.ttf
+          style: normal
+          weight: 900

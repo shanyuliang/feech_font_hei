@@ -1,9 +1,9 @@
 name: feech_font_hei
 version: 1.0.0
 description: "Flutter Experience Emma Can Help - Font - Hei"
-homepage: "https://github.com/shanyuliang/feech"
-repository: "https://github.com/shanyuliang/feech"
-issue_tracker: "https://github.com/shanyuliang/feech/issues"
+homepage: "https://github.com/shanyuliang/feech_font_hei"
+repository: "https://github.com/shanyuliang/feech_font_hei"
+issue_tracker: "https://github.com/shanyuliang/feech_font_hei/issues"
 platforms:
   android:
   ios:
@@ -21,7 +21,7 @@ flutter:
   generate: true
   uses-material-design: true
   fonts:
-    - family: FangZhengLanTingHeiPro
+    - family: HeiTi
       fonts:
         - asset: assets/fonts/FZLTHProGlobal-Extralight.ttf
           style: normal

@@ -26,6 +26,15 @@ Text(
 )
 ```
 
+```dart
+Text(
+  '你好，世界',
+  style: const TextStyle(
+    fontFamily: 'packages/feech_font_hei/HeiTi',
+  ),
+)
+```
+
 ## Additional information
 
 Contact me via shanyuliang@gmail.com
